@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TheWyLab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              jakarta: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
+              manrope: ["Manrope", "system-ui", "sans-serif"],
+            },
+            colors: {
+              "aura-red": "#FF3B30",
+              "aura-blue": "#007AFF",
+              "aura-green": "#34C759",
+              "aura-orange": "#FF9500",
+              "aura-purple": "#AF52DE",
+              "aura-yellow": "#FFCC02",
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-white text-black font-manrope overflow-x-hidden">
+    <!-- Navigation -->
+    <nav
+      class="flex justify-between items-center px-6 md:px-12 py-8 relative z-20"
+    >
+      <div class="text-2xl font-jakarta font-black tracking-tighter">THEWYLAB</div>
+      <div
+        class="hidden md:flex space-x-8 text-base font-manrope font-semibold uppercase tracking-wide"
+      >
+        <a href="#" class="hover:text-aura-red transition-colors">Programs</a>
+        <a href="#" class="hover:text-aura-blue transition-colors">About</a>
+        <a href="#" class="hover:text-aura-green transition-colors">Contact</a>
+      </div>
+      <button class="md:hidden">
+        <svg
+          class="w-6 h-6"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16"
+          ></path>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="px-6 md:px-12 py-16 md:py-24">
+      <div class="max-w-6xl">
+        <h1
+          class="text-6xl md:text-7xl lg:text-8xl font-jakarta font-black leading-none mb-8 tracking-tighter"
+        >
+          <span class="block">We create</span>
+          <span class="block text-aura-red">sticky</span>
+          <span class="block">learning</span>
+        </h1>
+        <p
+          class="text-lg md:text-xl text-gray-600 max-w-2xl mb-12 leading-relaxed font-manrope font-medium"
+        >
+          Innovative learning experience company creating immersive in-person and online experiences with interactive AI tools that make good learning happen.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <button
+            class="bg-black text-white px-8 py-4 text-sm font-manrope font-bold uppercase tracking-wide hover:bg-gray-800 transition-colors"
+          >
+            Start a program
+          </button>
+          <button
+            class="border-2 border-black text-black px-8 py-4 text-sm font-manrope font-bold uppercase tracking-wide hover:bg-black hover:text-white transition-all"
+          >
+            View our programs
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="px-6 md:px-12 py-16">
+
+      <h2
+        class="text-6xl md:text-7xl font-jakarta font-black mb-16 text-center tracking-tighter"
+      >
+        Our Programs
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-8 md:gap-16">
+        <div class="group">
+          <div class="aspect-[4/3] bg-aura-red mb-6 relative overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div
+                class="text-white text-8xl font-jakarta font-black tracking-tighter"
+              >
+                01
+              </div>
+            </div>
+          </div>
+          <h3 class="text-lg font-jakarta font-black mb-3 tracking-tight">
+            AI Navigators in Schools
+          </h3>
+          <p
+            class="text-gray-600 font-manrope font-medium text-sm leading-relaxed"
+          >
+            Epsom Durm Leo - Co-founded program bringing innovative AI navigation tools directly into educational environments.
+          </p>
+        </div>
+
+        <div class="group">
+          <div class="aspect-[4/3] bg-aura-blue mb-6 relative overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div
+                class="text-white text-8xl font-jakarta font-black tracking-tighter"
+              >
+                02
+              </div>
+            </div>
+          </div>
+          <h3 class="text-lg font-jakarta font-black mb-3 tracking-tight">
+            AI Interactive for LMS
+          </h3>
+          <p
+            class="text-gray-600 font-manrope font-medium text-sm leading-relaxed"
+          >
+            Transforming learning management systems with interactive AI tools that create sticky, memorable learning experiences.
+          </p>
+        </div>
+
+        <div class="group">
+          <div class="aspect-[4/3] bg-aura-green mb-6 relative overflow-hidden">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div
+                class="text-white text-8xl font-jakarta font-black tracking-tighter"
+              >
+                03
+              </div>
+            </div>
+          </div>
+          <h3 class="text-lg font-jakarta font-black mb-3 tracking-tight">
+            Creative Resources
+          </h3>
+          <p
+            class="text-gray-600 font-manrope font-medium text-sm leading-relaxed"
+          >
+            Films, video, music, and interactive content that brings learning to life across all platforms.
+          </p>
+        </div>
+
+        <div class="group">
+          <div
+            class="aspect-[4/3] bg-aura-orange mb-6 relative overflow-hidden"
+          >
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div
+                class="text-white text-8xl font-jakarta font-black tracking-tighter"
+              >
+                04
+              </div>
+            </div>
+          </div>
+          <h3 class="text-lg font-jakarta font-black mb-3 tracking-tight">
+            Live Facilitation
+          </h3>
+          <p
+            class="text-gray-600 font-manrope font-medium text-sm leading-relaxed"
+          >
+            Interactive live facilitation for schools and corporates, creating memorable learning moments that stick.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="px-6 md:px-12 py-16 md:py-24 bg-gray-50">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <h2
+            class="text-6xl md:text-7xl font-jakarta font-black mb-8 leading-tight tracking-tighter"
+          >
+            <span class="block">We create</span>
+            <span class="block text-aura-purple">innovative</span>
+            <span class="block">learning</span>
+          </h2>
+          <p
+            class="text-gray-600 mb-6 leading-relaxed text-base font-manrope font-medium"
+          >
+            We innovate learning experiences that stick. Our approach combines cutting-edge AI with creative storytelling to make good learning happen.
+          </p>
+          <p
+            class="text-gray-600 leading-relaxed text-base font-manrope font-medium"
+          >
+            Serving schools and corporates, we transform how people learn through immersive experiences that are both memorable and effective.
+          </p>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="aspect-square bg-aura-yellow"></div>
+          <div class="aspect-square bg-aura-purple"></div>
+          <div class="aspect-square bg-black"></div>
+          <div class="aspect-square bg-aura-red"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="px-6 md:px-12 py-16">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div>
+          <div
+            class="text-6xl md:text-7xl font-jakarta font-black text-aura-red mb-2 tracking-tighter"
+          >
+            50+
+          </div>
+          <div
+            class="text-sm font-manrope font-semibold uppercase tracking-wide text-gray-600"
+          >
+            Schools
+          </div>
+        </div>
+        <div>
+          <div
+            class="text-6xl md:text-7xl font-jakarta font-black text-aura-blue mb-2 tracking-tighter"
+          >
+            25+
+          </div>
+          <div
+            class="text-sm font-manrope font-semibold uppercase tracking-wide text-gray-600"
+          >
+            Corporates
+          </div>
+        </div>
+        <div>
+          <div
+            class="text-6xl md:text-7xl font-jakarta font-black text-aura-green mb-2 tracking-tighter"
+          >
+            5
+          </div>
+          <div
+            class="text-sm font-manrope font-semibold uppercase tracking-wide text-gray-600"
+          >
+            Years
+          </div>
+        </div>
+        <div>
+          <div
+            class="text-6xl md:text-7xl font-jakarta font-black text-aura-orange mb-2 tracking-tighter"
+          >
+            100%
+          </div>
+          <div
+            class="text-sm font-manrope font-semibold uppercase tracking-wide text-gray-600"
+          >
+            Sticky
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="px-6 md:px-12 py-16 md:py-24 bg-black text-white">
+      <div class="max-w-4xl">
+        <h2
+          class="text-6xl md:text-7xl font-jakarta font-black mb-8 leading-none tracking-tighter"
+        >
+          <span class="block">Let's create</span>
+          <span class="block text-aura-yellow">sticky</span>
+          <span class="block">learning</span>
+        </h2>
+        <p
+          class="text-gray-300 mb-12 text-lg font-manrope font-medium leading-relaxed"
+        >
+          Ready to transform your learning experiences? Let's make good learning happen.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <button
+            class="bg-aura-red text-white px-8 py-4 text-sm font-manrope font-bold uppercase tracking-wide hover:bg-red-600 transition-colors"
+          >
+            Start a program
+          </button>
+          <button
+            class="border-2 border-white text-white px-8 py-4 text-sm font-manrope font-bold uppercase tracking-wide hover:bg-white hover:text-black transition-all"
+          >
+            hello@thewylab.com
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="px-6 md:px-12 py-8 bg-black text-white border-t border-gray-800"
+    >
+      <div
+        class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6"
+      >
+        <div class="text-2xl font-jakarta font-black tracking-tighter">
+          THEWYLAB
+        </div>
+        <div
+          class="flex space-x-6 text-sm font-manrope font-semibold uppercase tracking-wide"
+        >
+          <a
+            href="#"
+            class="text-gray-400 hover:text-aura-red transition-colors"
+            >Instagram</a
+          >
+          <a
+            href="#"
+            class="text-gray-400 hover:text-aura-blue transition-colors"
+            >Twitter</a
+          >
+          <a
+            href="#"
+            class="text-gray-400 hover:text-aura-green transition-colors"
+            >LinkedIn</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+Aura Logo Made in Aura Meng To Remix Preview Code
